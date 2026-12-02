@@ -1,0 +1,295 @@
+.hero-content h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.hero-content p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  margin-bottom: 25px;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.top-bar {
+  background-color: #4e6e48;
+  color: #ffffff;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #3a5435;
+  line-height: 1.2;
+}
+
+.logo small {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #666;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #4e6e48;
+}
+
+.btn-nav {
+  background-color: #f39c12;
+  color: #ffffff !important;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.hero {
+  background-image: url('dog.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  width: 100%;
+  min-height: 430px;
+  background: linear-gradient(90deg, rgba(61, 90, 56, 0.92) 0%, rgba(61, 90, 56, 0.55) 60%, rgba(61, 90, 56, 0.15) 100%);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  color: #ffffff;
+  max-width: 550px;
+  padding: 40px 0;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.btn-orange {
+  display: inline-block;
+  background-color: #f39c12;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-orange:hover {
+  background-color: #d68910;
+}
+
+.services {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.section-desc {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  color: #666;
+  font-size: 14px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 14px;
+  padding: 25px 15px;
+  background-color: #ffffff;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #3a5435;
+}
+
+.card p {
+  font-size: 13px;
+  color: #666;
+}
+
+.card-active {
+  background-color: #4e6e48;
+  color: #ffffff;
+  border-color: #4e6e48;
+}
+
+.card-active h3,
+.card-active p {
+  color: #ffffff;
+}
+
+.about-section {
+  padding: 50px 0;
+}
+
+.about-section h1 {
+  font-size: 32px;
+  color: #3a5435;
+  margin-bottom: 15px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.feature-list {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.feature-list li {
+  margin-bottom: 8px;
+}
+
+.schedule-box {
+  margin-top: 40px;
+}
+
+.schedule-box h2 {
+  margin-bottom: 15px;
+  color: #3a5435;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #4e6e48;
+  color: #ffffff;
+}
+footer {
+  background-color: #2f422b;
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 13px;
+  margin-top: 40px;
+}
+nav{
+    background-color: rgb(250, 250, 250);
+    
+    padding:50px;
+    padding-left: 100px;
+    
+    
+}
+h1{
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+}
+p{
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+body{
+    margin: 0;
+}
+.hero{
+    background-image: url(./dog.jpg);
+    min-height: 100dvh;
+    padding: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
